@@ -1,6 +1,12 @@
 # 💫 About Me:
-Im currently a student @ NYP, working on school projects and internship projects. <br>Im looking to collaborate on hand-on projects of UI/UX and software development projects<br>Im currently learning C++, JavaScript, React.js codes<br>My fun fact is that Im initially a very awkward gurlly - get to know, Im totally diff
+Hi! I’m Yoshana 👋
+Currently a student at Nanyang Polytechnic exploring AI, software development, and everything in between. Most of my repos are school projects, internship work, and experiments where I’m learning by building (and sometimes debugging for hours 😅).
 
+I’m looking to collaborate on hands-on UI/UX and software development projects - I love turning ideas into something real and usable.
+
+Right now, I’m learning C++, JavaScript, and React.js.
+
+Fun fact: I might seem a little awkward at first… but once you get to know me, I’m a totally different person ✨
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yoshana-magendran-32666330a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yoshana.magendran.18@gmail.com) 
